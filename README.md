@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ShantanuBhuruk
 - 👀 I’m interested in java, Spring Boot, REST, Microservices, Hibernate
-- 🌱 I’m currently learning Spring Boot, Python, Falcon
-- 💞️ I’m looking to collaborate on Java
+- 🌱 I’m currently working on Python, Falcon framework
+- 💞️ I’m looking to collaborate on Java and Python Projects
 - 📫 One can reach me on my email shantanubhuruk@gmail.com
 
 <!---
